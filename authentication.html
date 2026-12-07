@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CNT 4714 Fall 2026 - Project 4 Enterprise System</title>
+
+    <style>
+        body {
+            background-color: black;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 25px;
+        }
+
+        h1 {
+            color: yellow;
+        }
+
+        h2 {
+            color: lime;
+        }
+
+        h3 {
+            color: red;
+        }
+
+        form {
+            color: yellow;
+            margin: 50px;
+        }
+
+        table {
+            margin: auto;
+        }
+
+        td {
+            padding: 5px;
+            text-align: left;
+        }
+
+         input {
+            background-color: rgb(71, 67, 7);
+            color: yellow;
+            padding: 5px;
+        }
+
+        input[type="submit"] {
+            color: lime;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome to the Fall 2026 Project 4 Enterprise System</h1>
+
+    <h2>A Servlet/JSP-based Multi-tiered Enterprise Application Using A Tomcat Container</h2>
+
+    <h3>- User Authentication Page -</h3>
+
+    <hr>
+
+    <form action="AuthenticationApp" method="post">
+        <table>
+            <tr>
+                <td>UserName</td>
+                <td><input type="text" name="username"></td>
+            </tr>
+
+            <tr>
+                <td>Password</td>
+                <td><input type="password" name="password"></td>
+            </tr>
+        </table>
+
+        <input type="submit" value="Click To Authenticate">
+    </form>
+
+    <hr>
+
+</body>
+</html>
