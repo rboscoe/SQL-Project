@@ -1,0 +1,64 @@
+<web-app>
+    <display-name>
+        CNT 4714 Fall 2026 Project 4 Enterprise System
+    </display-name>
+    <description>
+        A Servlet/JSP-based Multi-tiered Enterprise Application Using A Tomcat Container
+    </description>
+
+    <servlet>
+        <servlet-name>ClientUser</servlet-name>
+        <description>
+            Servlet for client-level users.
+        </description>
+        <servlet-class>ClientUserServlet</servlet-class>
+    </servlet>
+
+    <servlet>
+        <servlet-name>RootUser</servlet-name>
+        <description>
+            Servlet for root-level users.
+        </description>
+        <servlet-class>RootUserServlet</servlet-class>
+    </servlet>
+
+    <servlet>
+        <servlet-name>AccountantUser</servlet-name>
+        <description>
+            Servlet for accountant-level users.
+        </description>
+        <servlet-class>AccountantUserServlet</servlet-class>
+    </servlet>
+
+    <servlet>
+        <servlet-name>Authentication</servlet-name>
+        <description>
+            Servlet for user authentication.
+        </description>
+        <servlet-class>AuthenticationServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>ClientUser</servlet-name>
+        <url-pattern>/ClientUserApp</url-pattern>
+    </servlet-mapping>
+
+    <servlet-mapping>
+        <servlet-name>RootUser</servlet-name>
+        <url-pattern>/RootUserApp</url-pattern>
+    </servlet-mapping>
+
+    <servlet-mapping>
+        <servlet-name>AccountantUser</servlet-name>
+        <url-pattern>/AccountantUserApp</url-pattern>
+    </servlet-mapping>
+
+    <servlet-mapping>
+        <servlet-name>Authentication</servlet-name>
+        <url-pattern>/AuthenticationApp</url-pattern>
+    </servlet-mapping>
+
+    <welcome-file-list>
+        <welcome-file>authentication.html</welcome-file>
+    </welcome-file-list>
+</web-app>
